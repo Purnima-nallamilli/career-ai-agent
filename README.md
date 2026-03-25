@@ -84,7 +84,7 @@ streamlit run app.py
 
 ## 📸 Screenshots
 
-(Add your project screenshots here)
+![App Screenshot](images/Screenshot 2026-03-25 132409.png)
 
 ---
 
