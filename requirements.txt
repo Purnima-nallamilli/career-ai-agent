@@ -1,0 +1,16 @@
+# Core LLM & Agent Framework
+langchain>=0.2.0
+langgraph>=0.0.40
+langchain-google-genai>=1.0.0
+
+# Web Application
+streamlit>=1.32.0
+
+# External Tools (Search)
+tavily-python>=0.3.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Utilities
+requests>=2.31.0
